@@ -127,7 +127,7 @@ function displayCart(){
     });
 
     document.getElementById("subtotal").textContent =
-    "₦" + subtotal.toLocaleString();
+    "₦"+ subtotal.toLocaleString();
 
     document.getElementById("total").textContent =
     "₦" + (subtotal + 2000).toLocaleString();
