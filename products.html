@@ -3,50 +3,57 @@
 
 <head>
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Products | LuxeMira Jewelry</title>
+<title>Products | LuxeMira Jewelry</title>
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css">
 
 </head>
 
 <body>
 
-<!-- ================= HEADER ================= -->
+<!-- HEADER -->
 
 <header>
 
 <nav>
 
 <a href="index.html">
-<img src="images/logo.png" alt="LuxeMira Logo" class="logo">
+<img src="images/logo.png" class="logo" alt="LuxeMira Logo">
 </a>
 
 <ul>
 
 <li><a href="index.html">Home</a></li>
+
 <li><a href="about.html">About</a></li>
+
 <li><a href="products.html">Products</a></li>
+
 <li><a href="contacts.html">Contact</a></li>
 
 <li class="cart-icon">
+
 <a href="cart.html">
+
 <i class="fa-solid fa-cart-shopping"></i>
+
 <span id="cart-count">0</span>
+
 </a>
+
 </li>
 
 </ul>
@@ -55,7 +62,8 @@
 
 </header>
 
-<!-- ================= PAGE BANNER ================= -->
+
+<!-- PAGE BANNER -->
 
 <section class="page-banner">
 
@@ -65,34 +73,39 @@
 
 </section>
 
+
+<!-- SEARCH -->
+
 <section class="search-section">
 
-    <input
-        type="text"
-        id="search"
-        placeholder="Search jewelry...">
+<input
+type="text"
+id="search"
+placeholder="Search jewelry...">
 
 </section>
 
-<!-- ================= CATEGORIES ================= -->
+
+<!-- CATEGORIES -->
 
 <section class="categories">
 
-    <button class="active" data-filter="all">All</button>
+<button class="active" data-filter="all">All</button>
 
-    <button data-filter="necklaces">Necklaces</button>
+<button data-filter="necklaces">Necklaces</button>
 
-    <button data-filter="bracelets">Bracelets</button>
+<button data-filter="bracelets">Bracelets</button>
 
-    <button data-filter="earrings">Earrings</button>
+<button data-filter="earrings">Earrings</button>
 
-    <button data-filter="watches">Watches</button>
+<button data-filter="watches">Watches</button>
 
-    <button data-filter="anklets">Anklets</button>
+<button data-filter="anklets">Anklets</button>
 
 </section>
 
-<!-- ================= PRODUCTS ================= -->
+
+<!-- PRODUCTS -->
 
 <section class="products">
 
@@ -108,7 +121,7 @@
 
 <!-- PRODUCT 1 -->
 
-<div class="card" data-category="necklaces"></div>
+<div class="card" data-category="necklaces">
 
 <span class="badge">NEW</span>
 
@@ -128,7 +141,9 @@
 
 <p class="price">₦28,000</p>
 
-<a href="product-details.html" class="btn">View Details</a>
+<a href="product-details.html" class="btn">
+View Details
+</a>
 
 <a href="#"
 class="cart-btn"
@@ -137,6 +152,7 @@ data-price="28000"
 data-image="images/Gold-Necklace.jpg">
 Add to Cart
 </a>
+
 <a href="#"
 class="whatsapp-btn"
 data-name="Gold Necklace"
@@ -150,9 +166,10 @@ Order on WhatsApp
 
 </div>
 
+
 <!-- PRODUCT 2 -->
 
-<div class="card" data-category="rings">
+<div class="card" data-category="necklaces">
 
 <span class="heart">
 <i class="fa-regular fa-heart"></i>
@@ -170,7 +187,9 @@ Order on WhatsApp
 
 <p class="price">₦10,000</p>
 
-<a href="product-details.html" class="btn">View Details</a>
+<a href="product-details.html" class="btn">
+View Details
+</a>
 
 <a href="#"
 class="cart-btn"
@@ -193,10 +212,10 @@ Order on WhatsApp
 
 </div>
 
+
 <!-- PRODUCT 3 -->
 
-<div class="card"  data
--category="bracelets">
+<div class="card" data-category="bracelets">
 
 <span class="heart">
 <i class="fa-regular fa-heart"></i>
@@ -214,7 +233,9 @@ Order on WhatsApp
 
 <p class="price">₦22,000</p>
 
-<a href="product-details.html" class="btn">View Details</a>
+<a href="product-details.html" class="btn">
+View Details
+</a>
 
 <a href="#"
 class="cart-btn"
@@ -235,92 +256,97 @@ Order on WhatsApp
 
 </a>
 
+</div><!-- PRODUCT 4 -->
+
+<div class="card" data-category="earrings">
+
+    <span class="heart">
+        <i class="fa-regular fa-heart"></i>
+    </span>
+
+    <a href="product-details.html">
+        <img src="images/earring.jpg" alt="Luxury Earrings">
+    </a>
+
+    <h3>Luxury Earrings</h3>
+
+    <div class="rating">
+        ★★★★★
+    </div>
+
+    <p class="price">₦5,000</p>
+
+    <a href="product-details.html" class="btn">
+        View Details
+    </a>
+
+    <a href="#"
+       class="cart-btn"
+       data-name="Luxury Earrings"
+       data-price="5000"
+       data-image="images/earring.jpg">
+       Add to Cart
+    </a>
+
+    <a href="#"
+       class="whatsapp-btn"
+       data-name="Luxury Earrings"
+       data-price="5000">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        Order on WhatsApp
+
+    </a>
+
 </div>
 
-<!-- PRODUCT 4 -->
-
-<div class="card"  data-category="earrings">
-
-<span class="heart">
-<i class="fa-regular fa-heart"></i>
-</span>
-
-<a href="product-details.html">
-<img src="images/earring.jpg" alt="Luxury Earrings">
-</a>
-
-<h3>Luxury Earrings</h3>
-
-<div class="rating">
-★★★★★
-</div>
-
-<p class="price">₦5,000</p>
-
-<a href="product-details.html" class="btn">View Details</a>
-
-<a href="#"
-class="cart-btn"
-data-name="Luxury Earrings"
-data-price="5,000"
-data-image="images/earring.jpg">
-Add to Cart
-</a>
-
-<a href="#"
-class="whatsapp-btn"
-data-name="Luxury Earrings"
-data-price="5000">
-
-<i class="fa-brands fa-whatsapp"></i>
-
-Order on WhatsApp
-
-</a>
-
-</div>
 
 <!-- PRODUCT 5 -->
 
 <div class="card" data-category="bracelets">
 
-<span class="heart">
-<i class="fa-regular fa-heart"></i>
-</span>
+    <span class="heart">
+        <i class="fa-regular fa-heart"></i>
+    </span>
 
-<a href="product-details.html">
-<img src="images/bracelet.jpg" alt="Gold Bracelet">
-</a>
+    <a href="product-details.html">
+        <img src="images/bracelet.jpg" alt="Gold Bracelet">
+    </a>
 
-<h3>Gold Bracelet</h3>
+    <h3>Gold Bracelet</h3>
 
-<div class="rating">
-★★★★★
+    <div class="rating">
+        ★★★★★
+    </div>
+
+    <p class="price">₦2,500</p>
+
+    <a href="product-details.html" class="btn">
+        View Details
+    </a>
+
+    <a href="#"
+       class="cart-btn"
+       data-name="Gold Bracelet"
+       data-price="2500"
+       data-image="images/bracelet.jpg">
+       Add to Cart
+    </a>
+
+    <a href="#"
+       class="whatsapp-btn"
+       data-name="Gold Bracelet"
+       data-price="2500">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        Order on WhatsApp
+
+    </a>
+
 </div>
 
-<p class="price">₦2,500</p>
-
-<a href="product-details.html" class="btn">View Details</a>
-
-<a href="#"
-class="cart-btn"
-data-name="Gold Bracelet"
-data-price="2500"
-data-image="images/bracelet.jpg">
-Add to Cart
-</a>
-<a href="#"
-class="whatsapp-btn"
-data-name="Gold Bracelet"
-data-price="2,500">
-
-<i class="fa-brands fa-whatsapp"></i>
-
-Order on WhatsApp
-
-</a>
-
-</div>
 
 <!-- PRODUCT 6 -->
 
@@ -357,12 +383,16 @@ Order on WhatsApp
     <a href="#"
        class="whatsapp-btn"
        data-name="Double Layer Anklet"
-       data-price="2,500">
-       <i class="fa-brands fa-whatsapp"></i>
-       Order on WhatsApp
+       data-price="2500">
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        Order on WhatsApp
+
     </a>
 
 </div>
+
 
 <!-- PRODUCT 7 -->
 
@@ -400,15 +430,19 @@ Order on WhatsApp
        class="whatsapp-btn"
        data-name="Luxury Watch"
        data-price="23000">
-       <i class="fa-brands fa-whatsapp"></i>
-       Order on WhatsApp
+
+        <i class="fa-brands fa-whatsapp"></i>
+
+        Order on WhatsApp
+
     </a>
 
 </div>
 
+
 <!-- PRODUCT 8 -->
 
-<div class="card"    data -category="love-sets">
+<div class="card" data-category="love-sets">
 
     <span class="heart">
         <i class="fa-regular fa-heart"></i>
@@ -437,18 +471,20 @@ Order on WhatsApp
        data-image="images/love-sets.jpg">
        Add to Cart
     </a>
+
     <a href="#"
-class="whatsapp-btn"
-data-name="Love Set"
-data-price="5000">
+       class="whatsapp-btn"
+       data-name="Love Set"
+       data-price="5000">
 
-<i class="fa-brands fa-whatsapp"></i>
+        <i class="fa-brands fa-whatsapp"></i>
 
-Order on WhatsApp
+        Order on WhatsApp
 
-</a>
+    </a>
 
 </div>
+
 
 <!-- PRODUCT 9 -->
 
@@ -483,56 +519,67 @@ Order on WhatsApp
     </a>
 
     <a href="#"
-class="whatsapp-btn"
-data-name="Ear Cuffs"
-data-price="2,500">
+       class="whatsapp-btn"
+       data-name="Ear Cuffs"
+       data-price="2500">
 
-<i class="fa-brands fa-whatsapp"></i>
+        <i class="fa-brands fa-whatsapp"></i>
 
-Order on WhatsApp
+        Order on WhatsApp
 
-</a>
+    </a>
 
 </div>
 
 </div>
 
 </section>
+
 
 <!-- PAGINATION -->
 
 <section class="pagination">
 
-<a href="#">1</a>
-<a href="#">2</a>
-<a href="#">3</a>
-<a href="#">Next →</a>
+    <a href="#">1</a>
+    <a href="#">2</a>
+    <a href="#">3</a>
+    <a href="#">Next <i class="fa-solid fa-arrow-right"></i></a>
 
 </section>
+
 
 <!-- FOOTER -->
 
 <footer>
 
-<h2>LuxeMira Jewelry</h2>
+    <h2>LuxeMira Jewelry</h2>
 
-<p>Luxury Jewelry • Beauty • Elegance</p>
+    <p>Luxury Jewelry • Beauty • Elegance</p>
 
-<p>Email: Oodeemiracle@gmail.com </p>
+    <p>Email: oodeemiracle@gmail.com</p>
 
-<p>Phone: +234 815 272 8269</p>
+    <p>Phone: +234 815 272 8269</p>
 
-<p>© 2026 LuxeMira Jewelry. All Rights Reserved.</p>
+    <p>Location: Port Harcourt, Rivers State, Nigeria</p>
+
+    <p>&copy; 2026 LuxeMira Jewelry. All Rights Reserved.</p>
 
 </footer>
 
-<a href="https://wa.me/2348152728269"
-class="whatsapp-float"
-target="_blank">
 
-<i class="fa-brands fa-whatsapp"></i>
+<!-- FLOATING WHATSAPP BUTTON -->
+
+<a href="https://wa.me/2348152728269"
+   class="whatsapp-float"
+   target="_blank"
+   aria-label="Chat on WhatsApp">
+
+    <i class="fa-brands fa-whatsapp"></i>
 
 </a>
+
+
+<!-- JAVASCRIPT -->
 
 <script src="js/script.js"></script>
 
